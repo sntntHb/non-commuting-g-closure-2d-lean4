@@ -1,0 +1,23 @@
+{
+  "title": "Resolution of Milton's Open Question on 2D Non-Commuting, Non-Well-Ordered G-Closures (arXiv:2008.03394v1)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization affirmatively resolving Section 2, Remark 2.1 (source/main.tex, lines 470–473) of Graeme W. Milton, Some open problems in the theory of composites (arXiv:2008.03394v1, Aug 2020; Phil. Trans. R. Soc. A 379, 2021).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2008.03394",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
