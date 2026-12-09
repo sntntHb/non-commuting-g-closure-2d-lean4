@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4727](https://img.shields.io/badge/unsolved--science-PR%20%234727-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4727)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990802.svg)](https://doi.org/10.5281/zenodo.24990802)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization affirmatively resolving **Section 2, Remark 2.1** (`source/main.tex`, lines 470–473) of Graeme W. Milton, *Some open problems in the theory of composites* (`arXiv:2008.03394v1`, Aug 2020; *Phil. Trans. R. Soc. A* 379, 2021).
 
